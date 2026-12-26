@@ -144,6 +144,58 @@ dialog::backdrop{background:#000d}
 #intro .pc:nth-of-type(6){--x:25vw;--y:-80vh;--a:35deg;animation-delay:2.20s!important}
 #intro .pc:nth-of-type(7){--x:-90vw;--y:0px;--a:0deg;animation-delay:2.70s!important}
 #intro .pc:nth-of-type(8){--x:90vw;--y:0px;--a:0deg;animation-delay:2.85s!important}
+/* ===== theme: graphite & silver ===== */
+:root{--y:#c9ccd1;--o:#6a6f76;--k:#101113;--d:#1b1d20;--g:#62666d;--l:#eef0f2;--line:#dfe1e5;--r:14px;--sh:0 10px 30px #10111314}
+body{background:#fbfbfc}
+header{background:#101113ee;backdrop-filter:blur(10px);border-bottom:1px solid #ffffff17}
+nav a{border:0;border-radius:30px;padding:5px 11px;color:#d5d7da}
+nav a:hover{background:#ffffff14;color:#fff}
+nav a.on{background:linear-gradient(135deg,#f2f3f5,#aeb2b8);color:#101113}
+.ib{border-radius:30px;border-color:#ffffff33}
+#progress{background:linear-gradient(90deg,#6a6f76,#f2f3f5)}
+.btn{background:linear-gradient(135deg,#36393e,#101113);color:#fff;border:1px solid #101113;border-radius:40px;clip-path:none;box-shadow:0 8px 18px #10111326;padding:10px 28px}
+.btn:hover{background:linear-gradient(135deg,#6a6f76,#36393e);border-color:#6a6f76;color:#fff}
+.btn.alt,.hero .btn.alt{background:transparent;color:var(--k);border:1px solid #101113;box-shadow:none}
+.btn.alt:hover,.hero .btn.alt:hover{background:var(--k);color:#fff}
+.dk .btn,.scaf .btn{background:linear-gradient(135deg,#fff,#b8bcc2);color:#101113;border-color:#fff}
+.hero{background-color:#fff;background-image:linear-gradient(#10111309 1px,transparent 1px),linear-gradient(90deg,#10111309 1px,transparent 1px),radial-gradient(ellipse at 50% 0,#fff 30%,#e4e6e9);background-size:44px 44px,44px 44px,100% 100%}
+.hero h1 b{background:linear-gradient(100deg,#34373b,#8d929a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.page-head{background:radial-gradient(ellipse at 80% 0,#3a3d42,#101113 70%);padding:52px 0}
+.hz{height:5px;animation:none;background:linear-gradient(90deg,#101113,#6a6f76,#d9dbdf,#6a6f76,#101113)}
+section{padding:72px 0}
+section.alt{background:linear-gradient(180deg,#eef0f2,#e6e8eb)}
+section.dk{background:radial-gradient(ellipse at 50% 0,#383b40,#101113 75%)}
+h2{text-align:center;margin-bottom:38px}
+h2:after{margin:10px auto 0;width:90px;height:4px;border-radius:4px;background:linear-gradient(90deg,#101113,#b8bcc2)}
+.dk h2:after{background:linear-gradient(90deg,#6a6f76,#fff)}
+.card{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);position:relative}
+.card:before{content:"";position:absolute;top:0;inset-inline:0;height:4px;background:linear-gradient(90deg,#101113,#b8bcc2);transform:scaleX(0);transition:transform .4s;z-index:1}
+.card:hover{border-color:#aeb2b8;box-shadow:0 20px 40px #10111326}
+.card:hover:before{transform:none}
+.card .body{padding:22px}
+.card .body>div[aria-hidden]{filter:grayscale(1) brightness(1.6);background:linear-gradient(135deg,#34373b,#101113);width:62px;height:62px;border-radius:16px;display:grid;place-items:center;font-size:1.6rem!important}
+.tag{background:#e6e8eb;border-radius:20px;padding:2px 12px}
+.note{background:#eef0f2;border-radius:10px;color:var(--k)}
+.stats>div{border:1px solid #ffffff1f;border-radius:var(--r);padding:22px 10px;background:#ffffff0a}
+.stats b{background:linear-gradient(180deg,#fff,#8d929a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.chips{justify-content:center}
+.chips button{border-radius:30px;border-color:var(--line);color:var(--k)}
+.chips button.on{background:var(--k);color:#fff;border-color:var(--k)}
+input,select,textarea{border-radius:10px;border-color:#cdd0d5}
+input:focus,select:focus,textarea:focus{outline:3px solid #b8bcc2}
+table{border-radius:var(--r);overflow:hidden;box-shadow:var(--sh)}
+th,td{border-color:var(--line)}th{background:var(--d);color:#fff}
+.scaf{background:radial-gradient(ellipse at 50% 0,#34373b,#101113 75%);padding:40px 0}
+.scard{border-radius:var(--r);background:linear-gradient(180deg,#25272b,#17181b);border-color:#ffffff1a;transition:transform .3s,border-color .3s}
+.scard:hover{transform:translateY(-6px);border-color:#c9ccd1}
+.wa{background:linear-gradient(135deg,#4a4e54,#1b1d20);border:1px solid #ffffff40}
+footer{background:#0b0c0d;border-top:4px solid #2a2d31}
+.fg{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px}
+footer b{display:block;color:#fff;margin-bottom:6px}
+footer a{display:block}footer a:hover{color:#fff}
+footer .cp{border-top:1px solid #ffffff1a;margin-top:24px;padding-top:14px;text-align:center}
+@media(max-width:760px){.fg{grid-template-columns:1fr}section{padding:52px 0}}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -276,7 +328,7 @@ function logoBuild(){
 
 const PAGES={
 home:()=>`<div class="hero"><div class="wrap"><div class="in"><h1>${t('حلول متكاملة <b>لأنظمة السقالات</b> والهياكل المعدنية','Complete <b>scaffolding</b> and steel structure solutions')}</h1><p>${t('توريد وتأجير وتركيب وتصميم هندسي لشركات المقاولات والمصانع والمكاتب الهندسية.','Supply, rental, erection and engineering for contractors, factories and consultants.')}</p><div class="row"><a class="btn" href="#/products">${t('استعرض المنتجات','View products')}</a><a class="btn alt" href="#/quote">${t('اطلب عرض سعر','Request a quote')}</a></div></div></div>${logoBuild()}</div>`+scaffoldShow()+`<div class="hz"></div>`
- +sec(t('من نحن','About us'),`<p class="rv">${t('شركة متخصصة في السقالات وأنظمة الوصول والعمل على الارتفاعات.','Specialists in scaffolding, access and work-at-height systems.')}</p><a class="btn" href="#/about">${t('اعرف المزيد','Learn more')}</a>`)
+ +sec(t('من نحن','About us'),`<div style="text-align:center"><p class="rv" style="font-size:1.15rem;margin-bottom:18px">${t('شركة متخصصة في السقالات وأنظمة الوصول والعمل على الارتفاعات.','Specialists in scaffolding, access and work-at-height systems.')}</p><a class="btn" href="#/about">${t('اعرف المزيد','Learn more')}</a></div>`)
  +sec(t('منتجاتنا الرئيسية','Main products'),prodCards(PRODUCTS),'alt')
  +sec(t('خدماتنا','Services'),servCards())
  +sec(t('لماذا نحن','Why us'),feats(),'alt')
@@ -322,7 +374,8 @@ function render(){
   $('#nav').classList.remove('open');$('#menu').setAttribute('aria-expanded','false');
   $('#brand').textContent=t(CONFIG.name);$('#lang').textContent=lang==='ar'?'EN':'ع';
   $('#wa').textContent=t('واتساب','WhatsApp');$('#wa').target=CONFIG.whatsapp?'_blank':'';$('#wa').href=waLink(t('مرحباً، لدي استفسار عن السقالات','Hello, I have a scaffolding enquiry'));
-  $('#ft').innerHTML=`<div class="wrap">© ${new Date().getFullYear()} ${t(CONFIG.name)} — ${t('السقالات وأنظمة العمل على الارتفاعات','Scaffolding and access systems')}</div>`;
+  const fl=a=>a.map(n=>`<a href="#/${n[0]}">${t(n[1],n[2])}</a>`).join('');
+  $('#ft').innerHTML=`<div class="wrap"><div class="fg"><div><b>${t(CONFIG.name)}</b>${t('السقالات وأنظمة العمل على الارتفاعات والهياكل المعدنية','Scaffolding, access systems and steel structures')}</div><div><b>${t('روابط','Explore')}</b>${fl([['about','من نحن','About'],['products','المنتجات','Products'],['services','الخدمات','Services'],['projects','المشروعات','Projects']])}</div><div><b>${t('تواصل','Get in touch')}</b>${fl([['quote','طلب عرض سعر','Request a quote'],['calculator','الحاسبة','Estimator'],['contact','اتصل بنا','Contact']])}</div></div><div class="cp">© ${new Date().getFullYear()} ${t(CONFIG.name)}</div></div>`;
   document.title=(cur?t(...NAV.find(n=>n[0]===cur)?.slice(1)||['',''])+' | ':'')+t(CONFIG.name);
   compare();observe();
 }
