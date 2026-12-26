@@ -196,6 +196,44 @@ footer a{display:block}footer a:hover{color:#fff}
 footer .cp{border-top:1px solid #ffffff1a;margin-top:24px;padding-top:14px;text-align:center}
 @media(max-width:760px){.fg{grid-template-columns:1fr}section{padding:52px 0}}
 [hidden]{display:none!important}
+/* ===== theme: Egypt flag (red, white, black, gold) ===== */
+:root{--red:#ce1126;--gold:#c09300;--y:#fff;--o:#ce1126;--k:#0a0a0a;--d:#151515;--l:#f6f6f6}
+body{background:#fff}
+header{background:#000000f2;border-bottom:4px solid var(--red)}
+nav a.on{background:var(--red);color:#fff}
+#progress{background:var(--gold)}
+.btn{background:var(--red);border-color:var(--red);color:#fff;box-shadow:0 8px 18px #ce112640}
+.btn:hover{background:#000;border-color:#000;color:#fff}
+.btn.alt,.hero .btn.alt{background:#fff;color:#000;border:2px solid #000}
+.btn.alt:hover,.hero .btn.alt:hover{background:#000;color:#fff}
+.dk .btn{background:#fff;border-color:#fff;color:#000}.dk .btn:hover{background:var(--red);border-color:var(--red);color:#fff}
+.hero{background:linear-gradient(180deg,var(--red) 0 56px,#fff 56px calc(100% - 56px),#000 calc(100% - 56px));padding:90px 0;min-height:620px}
+.hero h1 b{background:none;color:var(--red)}
+.hz{height:12px;background:linear-gradient(180deg,var(--red) 0 33.3%,#fff 33.3% 66.6%,#000 66.6%)}
+.page-head{background:var(--red);border-bottom:14px solid #000;box-shadow:inset 0 -12px 0 #fff;padding:52px 0 60px}
+h2:after,.dk h2:after{background:linear-gradient(90deg,var(--red) 0 33%,var(--gold) 33% 66%,#000 66%)}
+.dk h2:after,section.alt h2:after{background:linear-gradient(90deg,#fff 0 33%,var(--gold) 33% 66%,#000 66%)}
+section.alt{background:var(--red);color:#fff}
+section.alt .card{color:var(--k)}
+section.alt>.wrap>p{color:#fff}
+section.dk,.scaf{background:#000}
+section.dk:has(.stats){background:var(--red)}
+.stats b{background:none;color:#fff}
+.stats>div{background:#00000026;border-color:#ffffff59}
+.card:before{background:linear-gradient(90deg,var(--red) 0 33%,var(--gold) 33% 66%,#000 66%)}
+.card:hover{border-color:var(--red)}
+.card .body>div[aria-hidden]{background:var(--red);filter:none;color:#fff}
+.tag{background:var(--red);color:#fff}
+.note{background:#fdecee;border-color:var(--red)}
+.chips button.on{background:var(--red);border-color:var(--red);color:#fff}
+input:focus,select:focus,textarea:focus{outline:3px solid #ce112666;border-color:var(--red)}
+th{background:#000;border-bottom:3px solid var(--red)}
+.scard{background:#141414;border-top:4px solid var(--red)}.scard:hover{border-color:var(--red)}
+.wa{background:var(--red);border-color:#fff}
+footer{background:#000;border-top:14px solid var(--red);box-shadow:inset 0 10px 0 #fff;padding-top:48px}
+footer b{color:var(--gold)}
+#intro{background:linear-gradient(180deg,var(--red) 0 12%,#fff 12% 88%,#000 88%)}
+@media(max-width:760px){.hero{padding:370px 0 90px}.build{top:70px}}
 </style>
 </head>
 <body>
