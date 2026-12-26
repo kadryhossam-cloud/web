@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حلول السقالات والهياكل المعدنية</title>
+<meta name="description" content="توريد وتأجير وتركيب أنظمة السقالات Ringlock وCuplock والإطارية والمتحركة، مع التصميم الهندسي وطلب عرض سعر.">
+<meta property="og:title" content="حلول السقالات والهياكل المعدنية">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--y:#ffc20e;--o:#f26a1b;--k:#121314;--d:#1c1e20;--g:#6b7075;--l:#f2f2f0;--w:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Cairo,Tahoma,sans-serif;background:var(--w);color:var(--k);line-height:1.8;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img,svg{max-width:100%;display:block}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+header{position:sticky;top:0;z-index:20;background:var(--k);color:var(--w);transition:box-shadow .3s}
+header.sh{box-shadow:0 6px 24px #0007}
+#progress{position:absolute;inset-block-end:0;inset-inline-start:0;height:3px;background:var(--o);width:0}
+.bar{display:flex;align-items:center;gap:14px;min-height:68px}
+.logo{display:flex;gap:10px;align-items:center;font-weight:900;margin-inline-end:auto}
+.logo i{width:36px;height:36px;background:repeating-linear-gradient(45deg,var(--y) 0 7px,var(--k) 7px 14px);border:2px solid var(--y)}
+nav{display:flex;gap:2px;flex-wrap:wrap}
+nav a{padding:6px 9px;font-size:.9rem;font-weight:600;border-bottom:3px solid transparent;transition:.25s}
+nav a:hover,nav a.on{color:var(--y);border-color:var(--y)}
+.ib{background:none;border:1px solid #555;color:var(--w);padding:4px 12px;cursor:pointer;font:inherit}
+#menu{display:none}
+@media(max-width:1100px){#menu{display:block}nav{display:none;position:absolute;top:100%;inset-inline:0;background:var(--d);flex-direction:column;padding:12px 16px;max-height:75vh;overflow:auto}nav.open{display:flex}}
+.btn{display:inline-block;background:var(--y);color:var(--k);border:2px solid var(--y);padding:10px 24px;font:700 1rem Cairo,Tahoma,sans-serif;cursor:pointer;transition:transform .2s,background .2s;clip-path:polygon(0 0,100% 0,100% 70%,calc(100% - 10px) 100%,0 100%)}
+.btn:hover{transform:translateY(-3px);background:var(--o);border-color:var(--o)}
+.btn.alt{background:transparent;color:inherit;clip-path:none}
+.btn.alt:hover{color:var(--k)}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.hero{background:var(--k) linear-gradient(#ffffff0a 1px,transparent 1px) 0 0/100% 40px;color:var(--w);padding:56px 0}
+.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.4rem);line-height:1.35;font-weight:900}
+.hero h1 b{color:var(--y)}
+.hero p{color:#c9cbce;margin:16px 0 26px;max-width:560px}
+.hero .in>*{animation:up .8s both}.hero .in>:nth-child(2){animation-delay:.15s}.hero .in>:nth-child(3){animation-delay:.3s}
+@keyframes up{from{opacity:0;transform:translateY(26px)}}
+.sc .tube{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw .9s forwards}
+.sc .deck{opacity:0;animation:drop .5s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes drop{from{opacity:0;transform:translateY(-18px)}to{opacity:1;transform:none}}
+.hz{height:12px;background:repeating-linear-gradient(45deg,var(--y) 0 18px,var(--k) 18px 36px);background-size:200% 100%;animation:march 30s linear infinite}
+@keyframes march{to{background-position:509px 0}}
+section{padding:58px 0}
+section.alt{background:var(--l)}
+section.dk{background:var(--d);color:var(--w)}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:900;margin-bottom:26px}
+h2:after{content:"";display:block;width:64px;height:5px;background:var(--y);margin-top:6px}
+h3{font-weight:700;font-size:1.12rem}
+.page-head{background:var(--k);color:var(--w);padding:34px 0}
+.page-head h1{font-weight:900;font-size:clamp(1.6rem,4vw,2.4rem)}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.card{background:var(--w);color:var(--k);border:1px solid #ddd;transition:transform .3s,box-shadow .3s,border-color .3s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-7px);box-shadow:0 14px 30px #0002;border-color:var(--y)}
+.card .pic{background:var(--d);overflow:hidden;aspect-ratio:4/3;border:0;padding:0;width:100%}
+.card .pic>*{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .pic>*{transform:scale(1.07)}
+.card .body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card .body .btn{margin-top:auto;align-self:start;padding:6px 18px}
+.muted{color:var(--g)}
+.tag{display:inline-block;background:var(--y);color:var(--k);font-size:.75rem;font-weight:700;padding:1px 8px;align-self:start}
+.note{border-inline-start:5px solid var(--o);background:#fff4e8;color:var(--k);padding:12px 16px;margin:14px 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px;text-align:center}
+.stats b{display:block;font-size:2.8rem;color:var(--y);font-weight:900}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chips button{font:600 .9rem Cairo,Tahoma;padding:5px 16px;border:1px solid var(--k);background:var(--w);cursor:pointer}
+.chips button.on{background:var(--k);color:var(--y)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{font-weight:600;font-size:.92rem;display:flex;flex-direction:column;gap:4px}
+input,select,textarea{font:inherit;padding:9px 12px;border:1px solid #bbb;background:var(--w);color:var(--k);width:100%}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--y);border-color:var(--k)}
+.full{grid-column:1/-1}
+table{width:100%;border-collapse:collapse;background:var(--w);color:var(--k)}
+th,td{border:1px solid #ccc;padding:9px 12px;text-align:start;vertical-align:top}
+th{background:var(--d);color:var(--y)}
+.scroll{overflow-x:auto}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media(max-width:760px){.hero .wrap,.two,form{grid-template-columns:1fr}}
+footer{background:var(--k);color:#aaa;padding:36px 0;font-size:.92rem}
+.wa{position:fixed;inset-inline-end:18px;bottom:18px;z-index:30;background:#1faa53;color:var(--w);border-radius:40px;padding:10px 18px;font-weight:700;box-shadow:0 6px 18px #0004;animation:pulse 2.4s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 14px #1faa5300}0%{box-shadow:0 0 0 0 #1faa5388}}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .7s,transform .7s}.rv.show{opacity:1;transform:none}
+.card.rv.show:hover{transform:translateY(-7px)}
+#app{animation:fade .4s}@keyframes fade{from{opacity:0}}
+dialog{margin:auto;border:0;background:var(--k);color:var(--w);width:min(900px,94vw);padding:14px;text-align:center}
+dialog::backdrop{background:#000d}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.sc .deck{opacity:1;transform:none}.sc .tube{stroke-dashoffset:0}}
+@media print{header,footer,.wa,.hz,.btn{display:none}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header id="hd"><div class="wrap bar">
+<a class="logo" href="#/"><i></i><span id="brand"></span></a>
+<nav id="nav"></nav>
+<button class="ib" id="lang" type="button"></button>
+<button class="ib" id="menu" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+</div><div id="progress"></div></header>
+<main id="app"></main>
+<footer id="ft"></footer>
+<a class="wa" id="wa" target="_blank" rel="noopener"></a>
+<dialog id="lb"><div id="lbimg"></div><p id="lbcap"></p><div class="row" style="justify-content:center"><button class="ib" data-lb="-1">‹</button><button class="ib" data-lb="0">✕</button><button class="ib" data-lb="1">›</button></div></dialog>
+
+<script>
+/* ========= بيانات الشركة: عدّل هنا ========= */
+const CONFIG={
+  name:['اسم الشركة','Company Name'],
+  phone:'',            // +20...
+  whatsapp:'',         // أرقام فقط مع كود الدولة: 2010xxxxxxxx
+  email:'',
+  address:['',''],     // ['العنوان بالعربي','Address in English']
+  hours:['',''],
+  social:{Facebook:'',LinkedIn:'',Instagram:'',YouTube:''},
+  formEndpoint:'',     // رابط خدمة استقبال النماذج (يقبل POST + ملفات)
+  gaId:'',             // G-XXXXXXX
+  videos:[],           // روابط YouTube embed
+  stats:[[120,'مشروع منفّذ','Projects'],[10,'سنوات خبرة','Years'],[60,'عميل','Clients'],[40,'فني ومهندس','Staff']],
+  sampleStats:true     // اجعلها false بعد وضع أرقام الشركة الحقيقية
+};
+
+let lang='ar';try{lang=localStorage.getItem('lang')||'ar'}catch(e){}
+const t=(a,e)=>Array.isArray(a)?a[lang==='ar'?0:1]:(lang==='ar'?a:e);
+const $=s=>document.querySelector(s);
+
+/* المنتجات: أضف img:'رابط صورة' و pdf:'رابط الكتالوج' لكل منتج */
+const PRODUCTS=[
+ {id:'ringlock',n:['سقالات Ringlock','Ringlock Scaffolding'],s:['نظام معياري بوردة دائرية وأوتاد قفل.','Modular rosette-and-wedge system.'],
+  d:['قوائم رأسية بوردات موزعة على مسافات ثابتة، تتيح ربط العوارض والمدادات في حتى 8 اتجاهات، فيناسب الواجهات المعقدة والمنشآت الصناعية.','Standards carry rosettes at fixed spacing with up to 8 connection points, suited to complex facades and industrial plants.'],
+  u:['المنشآت الصناعية والبترولية، الكباري، الأشكال الدائرية','Industrial and petroleum plants, bridges, curved structures'],speed:['سريع','Fast'],flex:['عالية جداً','Very high'],h:['متوسطة إلى عالية','Medium to high']},
+ {id:'cuplock',n:['سقالات Cuplock','Cuplock Scaffolding'],s:['قفل كوبايات سريع بدون مسامير سائبة.','Fast cup joint with no loose parts.'],
+  d:['كوب سفلي ثابت وكوب علوي متحرك يقفلان حتى أربع قطع أفقية في نقطة واحدة بضربة مطرقة.','A fixed lower cup and sliding upper cup lock up to four members at one node with a hammer blow.'],
+  u:['الشدات المعدنية ودعم الأسقف، المباني السكنية والتجارية','Falsework and slab support, residential and commercial buildings'],speed:['سريع','Fast'],flex:['عالية','High'],h:['متوسطة إلى عالية','Medium to high']},
+ {id:'frame',n:['السقالات الإطارية','Frame Scaffolding'],s:['إطارات جاهزة للأعمال المتكررة والتشطيبات.','Ready frames for repetitive and finishing work.'],
+  d:['إطارات مسبقة اللحام تربط بمقصات متقاطعة، سهلة التركيب في الواجهات المستقيمة.','Welded frames joined by cross braces, simple to erect on straight facades.'],
+  u:['التشطيبات، الدهانات، الواجهات المنتظمة','Finishing, painting, regular facades'],speed:['سريع جداً','Very fast'],flex:['محدودة','Limited'],h:['منخفضة إلى متوسطة','Low to medium']},
+ {id:'tube',n:['سقالات المواسير والكلامبات','Tube & Clamp'],s:['مرونة كاملة للأشكال غير المنتظمة.','Full freedom for irregular shapes.'],
+  d:['مواسير وكلامبات يمكن تثبيتها عند أي نقطة، وتحتاج إلى فنيين ذوي خبرة.','Tubes and couplers fixed at any point; needs experienced erectors.'],
+  u:['المصانع، خطوط المواسير، أعمال الصيانة','Factories, pipe racks, maintenance'],speed:['أبطأ','Slower'],flex:['قصوى','Maximum'],h:['حسب التصميم','Per design']},
+ {id:'mobile',n:['السقالات المتحركة','Mobile Scaffolding'],s:['أبراج على عجلات بفرامل للأعمال الداخلية.','Towers on braked castors for indoor work.'],
+  d:['برج عمل على عجلات مع منصة وسلم داخلي. تقفل الفرامل قبل الصعود ولا يُحرك البرج وعليه أشخاص أو خامات.','A work tower on castors with platform and internal ladder. Lock brakes before climbing; never move it with people or materials on it.'],
+  u:['الأسقف، التكييف والكهرباء، المخازن','Ceilings, MEP works, warehouses'],speed:['سريع جداً','Very fast'],flex:['متوسطة','Medium'],h:['منخفضة','Low']},
+ {id:'acc',n:['إكسسوارات السقالات','Scaffold Accessories'],s:['قواعد ووصلات ومنصات وسلالم.','Base jacks, couplers, platforms, ladders.'],
+  d:['قواعد ثابتة وقابلة للضبط، وصلات، منصات معدنية، سلالم، حواجز أمان وألواح أقدام.','Fixed and adjustable base jacks, couplers, steel planks, ladders, guardrails and toe boards.'],
+  u:['استكمال وتأمين جميع الأنظمة','Completing and securing all systems'],speed:['—','—'],flex:['—','—'],h:['—','—']}
+];
+const SERVICES=[
+ ['📦','توريد السقالات','Supply','توريد الأنظمة ومكوناتها حسب جدول المشروع.','Systems and components to your schedule.'],
+ ['🔁','التأجير','Rental','تأجير للمشروعات قصيرة وطويلة الأجل.','Short and long term hire.'],
+ ['🛠️','التركيب والفك','Erection & dismantling','فرق مؤهلة تحت إشراف فني.','Qualified crews under supervision.'],
+ ['📐','التصميم الهندسي','Engineering design','رسومات تنفيذية وحسابات أحمال.','Shop drawings and load calculations.'],
+ ['🔍','الفحص والصيانة','Inspection & maintenance','فحص المكونات واستبعاد التالف.','Component checks and rejection of damaged parts.'],
+ ['💬','الاستشارات الفنية','Consulting','اختيار النظام المناسب لطبيعة مشروعك.','Choosing the right system for your project.']];
+const CATS={res:['سكني','Residential'],com:['تجاري','Commercial'],ind:['صناعي','Industrial'],infra:['بنية تحتية','Infrastructure'],oil:['بترول وطاقة','Oil & energy']};
+const PROJECTS=[['res','مجمع سكني','Residential compound','frame'],['com','برج إداري','Office tower','ringlock'],['ind','توسعة مصنع','Factory extension','tube'],['infra','كوبري خرساني','Concrete bridge','cuplock'],['oil','صيانة خزانات','Tank maintenance','ringlock'],['com','مركز تجاري','Shopping mall','mobile']];
+const POSTS=[
+ ['أنواع السقالات واستخداماتها','Scaffold types and uses','الإطارية للأعمال المنتظمة، Cuplock وRinglock للمشروعات الأكبر، المواسير للأشكال غير المنتظمة، والمتحركة للأعمال الداخلية.','Frame for regular work, Cuplock and Ringlock for larger jobs, tube and clamp for irregular shapes, mobile towers for indoor work.'],
+ ['الفرق بين Ringlock وCuplock','Ringlock vs Cuplock','Ringlock يتيح اتجاهات وزوايا أكثر عبر الوردة. Cuplock بسيط وسريع في الشبكات المتعامدة ودعم الأسقف. الاختيار يعتمد على شكل المنشأ والأحمال وخبرة الفريق.','Ringlock offers more directions and angles. Cuplock is simple and quick on square grids and slab support. Choose by geometry, loads and crew experience.'],
+ ['معايير اختيار السقالة','How to choose a scaffold','حدد الارتفاع وشكل الواجهة وأحمال العمل وطبيعة الأرض ومدة المشروع، ثم اطلب تصميماً من مهندس مختص.','Define height, facade shape, working loads, ground conditions and duration, then get a design from a qualified engineer.'],
+ ['اشتراطات السلامة المهنية','Safety essentials','قواعد مستوية على أرض قوية، تربيط بالمبنى، حواجز وألواح أقدام، وسلالم صعود آمنة، ولا استخدام قبل الفحص.','Level bases on firm ground, ties to the structure, guardrails and toe boards, safe access, and no use before inspection.'],
+ ['أهمية الفحص والصيانة','Why inspect','يُفحص قبل أول استخدام ودورياً وبعد أي تعديل أو طقس شديد. تُستبعد المواسير المنحنية أو المتآكلة.','Inspect before first use, at intervals, and after changes or severe weather. Reject bent or corroded tubes.'],
+ ['تقنيات حديثة في السقالات','New technology','النمذجة ثلاثية الأبعاد وربطها بـ BIM، وتتبع المكونات بالأكواد، ومكونات أخف وزناً.','3D and BIM modelling, coded component tracking and lighter parts.']];
+
+/* رسم سقالة SVG (تظهر لحين إضافة صور حقيقية) */
+function art(bays=4,lifts=3,anim=false,seed=0){
+  const W=400,H=300,x0=40,y0=270,bw=320/bays,lh=230/lifts;let s='',i=0;
+  const line=(x1,y1,x2,y2,c,w)=>{const d=anim?`class="tube" style="--len:${Math.hypot(x2-x1,y2-y1)};animation-delay:${(i++*.05).toFixed(2)}s"`:'';s+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}" ${d}/>`};
+  for(let b=0;b<=bays;b++){const x=x0+b*bw;line(x,y0,x,y0-lifts*lh-22,'#c9ced3',5);s+=`<rect x="${x-9}" y="${y0}" width="18" height="6" fill="#f26a1b"/>`}
+  for(let l=0;l<lifts;l++){const y=y0-l*lh;for(let b=0;b<bays;b++){const x=x0+b*bw;if((b+l+seed)%2===0)line(x,y,x+bw,y-lh,'#f26a1b',3)}
+    line(x0,y-lh,x0+320,y-lh,'#c9ced3',4);line(x0,y-lh-18,x0+320,y-lh-18,'#8b9196',2);
+    s+=`<rect class="${anim?'deck':''}" style="animation-delay:${1.6+l*.3}s" x="${x0-4}" y="${y-lh-3}" width="328" height="7" fill="#ffc20e"/>`}
+  return `<svg class="sc" viewBox="0 0 ${W} ${H}" role="img" aria-label="${t('رسم توضيحي لسقالة','Scaffold illustration')}"><rect width="${W}" height="${H}" fill="#1c1e20"/>${s}<rect y="276" width="${W}" height="3" fill="#6b7075"/></svg>`;
+}
+const pic=(p,i)=>p.img?`<img src="${p.img}" alt="${t(p.n)}" loading="lazy">`:art(3+i%3,2+i%3,false,i);
+
+const prodCards=list=>`<div class="grid">${list.map(p=>{const i=PRODUCTS.indexOf(p);return `<article class="card rv"><a class="pic" href="#/product/${p.id}">${pic(p,i)}</a><div class="body"><h3>${t(p.n)}</h3><p class="muted">${t(p.s)}</p><a class="btn" href="#/product/${p.id}">${t('التفاصيل','Details')}</a></div></article>`}).join('')}</div>`;
+const servCards=()=>`<div class="grid">${SERVICES.map(s=>`<div class="card rv"><div class="body"><div style="font-size:2rem" aria-hidden="true">${s[0]}</div><h3>${t(s[1],s[2])}</h3><p class="muted">${t(s[3],s[4])}</p></div></div>`).join('')}</div>`;
+const projCards=list=>`<div class="grid">${list.map((p,i)=>`<article class="card rv"><div class="pic">${art(4,3,false,i)}</div><div class="body"><span class="tag">${t('مشروع نموذجي - استبدله','Sample - replace')}</span><h3>${t(p[1],p[2])}</h3><p class="muted">${t('النوع','Type')}: ${t(CATS[p[0]])}<br>${t('النظام','System')}: ${t(PRODUCTS.find(x=>x.id===p[3]).n)}<br>${t('الموقع والتاريخ ووصف الأعمال: تُستكمل','Location, date and scope: to be added')}</p></div></article>`).join('')}</div>`;
+const sec=(title,body,cls='')=>`<section class="${cls}"><div class="wrap">${title?`<h2 class="rv">${title}</h2>`:''}${body}</div></section>`;
+const head=title=>`<div class="page-head"><div class="wrap"><h1>${title}</h1></div></div><div class="hz"></div>`;
+const stats=()=>`<div class="stats">${CONFIG.stats.map(s=>`<div class="rv"><b data-n="${s[0]}">0</b>${t(s[1],s[2])}</div>`).join('')}</div>${CONFIG.sampleStats?`<p style="text-align:center;opacity:.6">${t('* أرقام توضيحية وليست بيانات فعلية','* Placeholder figures, not real data')}</p>`:''}`;
+const cta=()=>sec('',`<div class="rv" style="text-align:center"><h3 style="font-size:1.6rem">${t('جاهز لبدء مشروعك؟','Ready to start?')}</h3><p>${t('أرسل تفاصيل المشروع ليتم إعداد عرض السعر.','Send your project details for a quotation.')}</p><a class="btn" href="#/quote">${t('اطلب عرض سعر','Request a quote')}</a></div>`,'dk');
+const feats=()=>`<div class="grid">${[['السلامة أولاً','Safety first','فحص المكونات وتأمين منصات العمل.','Checked parts and protected platforms.'],['دعم هندسي','Engineering support','تصميم ورسومات قبل التنفيذ.','Design and drawings before work.'],['التزام بالمواعيد','On-time delivery','خطة توريد وتركيب واضحة.','A clear supply and erection plan.']].map(f=>`<div class="card rv"><div class="body"><h3>${t(f[0],f[1])}</h3><p class="muted">${t(f[2],f[3])}</p></div></div>`).join('')}</div>`;
+const chips=(obj,attr)=>`<div class="chips"><button class="on" data-${attr}="all">${t('الكل','All')}</button>${Object.entries(obj).map(([k,v])=>`<button data-${attr}="${k}">${t(v)}</button>`).join('')}</div>`;
+const field=(name,label,type='text',extra='')=>`<label>${label}<input name="${name}" type="${type}" ${extra}></label>`;
+const opts=a=>a.map(x=>`<option>${x}</option>`).join('');
+
+const PAGES={
+home:()=>`<div class="hero"><div class="wrap"><div class="in"><h1>${t('حلول متكاملة <b>لأنظمة السقالات</b> والهياكل المعدنية','Complete <b>scaffolding</b> and steel structure solutions')}</h1><p>${t('توريد وتأجير وتركيب وتصميم هندسي لشركات المقاولات والمصانع والمكاتب الهندسية.','Supply, rental, erection and engineering for contractors, factories and consultants.')}</p><div class="row"><a class="btn" href="#/products">${t('استعرض المنتجات','View products')}</a><a class="btn alt" href="#/quote">${t('اطلب عرض سعر','Request a quote')}</a></div></div><div>${art(4,3,true)}</div></div></div><div class="hz"></div>`
+ +sec(t('من نحن','About us'),`<p class="rv">${t('شركة متخصصة في السقالات وأنظمة الوصول والعمل على الارتفاعات.','Specialists in scaffolding, access and work-at-height systems.')}</p><a class="btn" href="#/about">${t('اعرف المزيد','Learn more')}</a>`)
+ +sec(t('منتجاتنا الرئيسية','Main products'),prodCards(PRODUCTS),'alt')
+ +sec(t('خدماتنا','Services'),servCards())
+ +sec(t('لماذا نحن','Why us'),feats(),'alt')
+ +sec(t('مشروعاتنا','Projects'),projCards(PROJECTS.slice(0,3)))
+ +sec('',stats(),'dk')
+ +sec(t('آراء العملاء','Testimonials'),`<div class="grid">${[1,2,3].map(n=>`<div class="card rv"><div class="body"><span class="tag">${t('مكان محجوز','Placeholder')}</span><p class="muted">${t('يضاف هنا رأي عميل حقيقي بعد موافقته.','Add a real client review here, with permission.')}</p></div></div>`).join('')}</div>`,'alt')+cta(),
+
+about:()=>head(t('من نحن','About us'))+sec('',`<div class="grid">${[['نبذة وتاريخ التأسيس','Overview and founding','تضاف سنة التأسيس وقصة الشركة ومجالات تخصصها.','Add founding year, story and specialities.'],['رؤيتنا','Vision','أن نكون الشريك الموثوق للعمل الآمن على الارتفاعات.','To be the trusted partner for safe work at height.'],['رسالتنا','Mission','تقديم أنظمة سليمة ودعم هندسي يحمي العاملين ويحترم الجدول الزمني.','Sound systems and engineering that protect workers and schedules.'],['قيمنا وأهدافنا','Values and goals','السلامة، الجودة، الالتزام، الشفافية.','Safety, quality, commitment, transparency.'],['الفريق والإدارة الهندسية','Team and engineering','تضاف أسماء الإدارة والمهندسين ووظائفهم.','Add managers, engineers and roles.'],['شهادات الجودة','Certificates','تضاف الشهادات والاعتمادات السارية فقط.','Add only valid certificates.'],['سياسة الجودة','Quality policy','فحص المكونات عند الاستلام والإرجاع واستبعاد التالف.','Components checked out and in; damaged parts rejected.'],['السلامة المهنية','Health and safety','مهمات وقاية وحماية من السقوط وفحص موثق قبل الاستخدام.','PPE, fall protection and documented pre-use inspection.']].map(a=>`<div class="card rv"><div class="body"><h3>${t(a[0],a[1])}</h3><p class="muted">${t(a[2],a[3])}</p></div></div>`).join('')}</div>`)+sec('',stats(),'dk')+cta(),
+
+products:()=>head(t('المنتجات','Products'))+sec('',chips(Object.fromEntries(PRODUCTS.map(p=>[p.id,p.n])),'pf')+`<div id="plist">${prodCards(PRODUCTS)}</div><p style="margin-top:24px" class="row"><a class="btn alt" href="#/compare">${t('قارن الأنظمة','Compare systems')}</a><button class="btn" data-print>${t('الكتالوج PDF','PDF catalogue')}</button></p>`),
+
+product:id=>{const p=PRODUCTS.find(x=>x.id===id);if(!p)return PAGES.products();const i=PRODUCTS.indexOf(p),tbd=t('تُستكمل من بيانات المصنّع','Add from manufacturer data');
+ return head(t(p.n))+sec('',`<div class="two"><div><div id="main" style="border:4px solid var(--y)">${pic(p,i)}</div><div class="row" style="margin-top:10px">${[0,1,2].map(k=>`<button class="ib" style="width:90px;padding:0" data-thumb="${k}" aria-label="${k+1}">${art(3+k,2+k,false,k)}</button>`).join('')}</div></div><div><p>${t(p.d)}</p><h3>${t('الاستخدامات','Uses')}</h3><p>${t(p.u)}</p><div class="row"><a class="btn" href="#/quote/${p.id}">${t('اطلب عرض سعر','Request a quote')}</a>${p.pdf?`<a class="btn alt" href="${p.pdf}" download>PDF</a>`:`<button class="btn alt" data-print>${t('حفظ الصفحة PDF','Save page as PDF')}</button>`}<a class="btn alt" ${CONFIG.whatsapp?'target="_blank" rel="noopener"':''} href="${waLink(t(p.n))}">${t('واتساب','WhatsApp')}</a></div></div></div><h2 style="margin-top:36px">${t('المواصفات الفنية','Technical data')}</h2><table>${[['الخامة','Material'],['الأبعاد','Dimensions'],['الأوزان','Weights'],['أحمال التشغيل','Safe working loads'],['التشطيب والحماية من التآكل','Finish and corrosion protection'],['شهادات المطابقة','Conformity certificates']].map(r=>`<tr><th>${t(r)}</th><td>${tbd}</td></tr>`).join('')}</table>`)},
+
+services:()=>head(t('الخدمات','Services'))+sec('',servCards())+cta(),
+projects:()=>head(t('المشروعات السابقة','Projects'))+sec('',chips(CATS,'cf')+`<div id="jlist">${projCards(PROJECTS)}</div>`),
+
+gallery:()=>head(t('المعرض','Gallery'))+sec('',`<div class="grid">${galleryItems().map((g,i)=>`<div class="card rv"><button class="pic" data-open="${i}" style="cursor:zoom-in">${g.html}</button><div class="body">${g.cap}</div></div>`).join('')}</div>`)+sec(t('الفيديوهات','Videos'),CONFIG.videos.length?`<div class="grid">${CONFIG.videos.map(v=>`<iframe src="${v}" title="video" style="width:100%;aspect-ratio:16/9;border:0" allowfullscreen loading="lazy"></iframe>`).join('')}</div>`:`<p class="muted">${t('تضاف روابط الفيديوهات في CONFIG.videos','Add video links in CONFIG.videos')}</p>`,'alt'),
+
+quote:id=>{const sel=PRODUCTS.find(x=>x.id===id);return head(t('طلب عرض سعر','Request a quote'))+sec('',`<form id="qf">${field('name',t('اسم العميل أو الشركة *','Name or company *'),'text','required autocomplete="name"')}${field('phone',t('رقم الهاتف *','Phone *'),'tel','required pattern="[0-9+ ()\\-]{8,20}" dir="ltr"')}${field('email',t('البريد الإلكتروني','Email'),'email')}${field('project',t('اسم المشروع','Project name'))}${field('location',t('موقع المشروع','Project location'))}<label>${t('نوع السقالات *','Scaffold type *')}<select name="type" required><option value="">${t('اختر','Choose')}</option>${PRODUCTS.map(p=>`<option ${p===sel?'selected':''}>${t(p.n)}</option>`).join('')}</select></label>${field('qty',t('الكمية (قطعة أو م² واجهة) *','Quantity (pieces or facade m²) *'),'text','required')}<label>${t('نوع الطلب','Request type')}<select name="mode" id="mode"><option value="buy">${t('شراء','Purchase')}</option><option value="rent">${t('تأجير','Rental')}</option></select></label><label id="dur" hidden>${t('مدة التأجير','Rental period')}<input name="duration"></label>${field('date',t('موعد التوريد المتوقع','Expected delivery'),'date')}<label class="full">${t('تفاصيل إضافية','Details')}<textarea name="notes" rows="4"></textarea></label><label class="full">${t('مرفقات (PDF، رسومات، صور)','Attachments (PDF, drawings, images)')}<input name="files" type="file" multiple accept=".pdf,.dwg,.dxf,image/*"></label><div class="full"><button class="btn">${t('إرسال الطلب','Send request')}</button></div></form><div class="out" aria-live="polite"></div>`)},
+
+calculator:()=>head(t('حاسبة الاحتياجات التقديرية','Quantity estimator'))+sec('',`<div class="note">${t('تقدير أولي لواجهة مستقيمة بصف واحد. لا يشمل التربيط أو الأحمال ولا يصلح للتنفيذ قبل مراجعة هندسية.','Preliminary estimate for one straight facade run. Excludes ties and load checks; needs engineering review before use.')}</div><form id="cf">${field('L',t('طول الواجهة (م)','Facade length (m)'),'number','min="1" max="1000" step="0.1" value="20" required')}${field('H',t('الارتفاع (م)','Height (m)'),'number','min="2" max="60" step="0.1" value="8" required')}${field('B',t('طول الباكية (م)','Bay length (m)'),'number','min="1" max="3" step="0.1" value="2.5" required')}${field('P',t('عدد مناسيب المنصات','Platform levels'),'number','min="1" max="30" value="2" required')}<div class="full"><button class="btn">${t('احسب','Calculate')}</button></div></form><div class="out scroll" aria-live="polite" style="margin-top:20px"></div>`),
+
+compare:()=>head(t('مقارنة الأنظمة','Compare systems'))+sec('',`<div class="row" style="margin-bottom:20px">${[0,1].map(i=>`<select class="cmp" aria-label="${t('النظام','System')} ${i+1}" style="width:auto">${PRODUCTS.slice(0,5).map((p,k)=>`<option value="${k}" ${k===i?'selected':''}>${t(p.n)}</option>`).join('')}</select>`).join('')}</div><div id="cmpt" class="scroll"></div>`),
+
+blog:id=>id!==undefined&&POSTS[id]?head(t(POSTS[id][0],POSTS[id][1]))+sec('',`<p>${t(POSTS[id][2],POSTS[id][3])}</p><a class="btn alt" href="#/blog">${t('كل المقالات','All articles')}</a>`)+cta():head(t('المدونة','Blog'))+sec('',`<div class="grid">${POSTS.map((p,i)=>`<article class="card rv"><div class="body"><h3>${t(p[0],p[1])}</h3><p class="muted">${t(p[2],p[3]).slice(0,80)}…</p><a class="btn" href="#/blog/${i}">${t('اقرأ','Read')}</a></div></article>`).join('')}</div>`),
+
+contact:()=>{const c=CONFIG,na=t('يُضاف','To be added');return head(t('اتصل بنا','Contact us'))+sec('',`<div class="two"><div><p><b>${t('العنوان','Address')}:</b> ${t(c.address)||na}<br><b>${t('الهاتف','Phone')}:</b> <bdi>${c.phone||na}</bdi><br><b>${t('البريد','Email')}:</b> ${c.email||na}<br><b>${t('واتساب','WhatsApp')}:</b> <bdi>${c.whatsapp||na}</bdi><br><b>${t('مواعيد العمل','Hours')}:</b> ${t(c.hours)||na}</p><p>${Object.entries(c.social).filter(s=>s[1]).map(([k,v])=>`<a class="tag" href="${v}" target="_blank" rel="noopener">${k}</a>`).join(' ')}</p>${t(c.address)?`<iframe title="map" style="width:100%;height:260px;border:0" loading="lazy" src="https://www.google.com/maps?q=${encodeURIComponent(t(c.address))}&output=embed"></iframe>`:`<div class="note">${t('الخريطة تظهر بعد إضافة العنوان.','The map appears once an address is set.')}</div>`}</div><div><form id="mf">${field('name',t('الاسم *','Name *'),'text','required')}${field('phone',t('الهاتف *','Phone *'),'tel','required')}<label class="full">${t('رسالتك *','Message *')}<textarea name="notes" rows="5" required></textarea></label><div class="full"><button class="btn">${t('إرسال','Send')}</button></div></form><div class="out" aria-live="polite"></div></div></div>`)}
+};
+
+const NAV=[['','الرئيسية','Home'],['about','من نحن','About'],['products','المنتجات','Products'],['services','الخدمات','Services'],['projects','المشروعات','Projects'],['gallery','المعرض','Gallery'],['calculator','الحاسبة','Estimator'],['compare','المقارنة','Compare'],['blog','المدونة','Blog'],['contact','اتصل بنا','Contact'],['quote','عرض سعر','Quote']];
+const galleryItems=()=>[...PRODUCTS.map((p,i)=>({html:pic(p,i),cap:t(p.n)}))];
+const waLink=text=>CONFIG.whatsapp?`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(text)}`:'#/contact';
+
+let io;
+function render(){
+  const [,page='',arg]=location.hash.split('/');
+  document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+  const app=$('#app');app.style.animation='none';app.offsetWidth;app.style.animation='';
+  app.innerHTML=(PAGES[page]||PAGES.home)(arg);
+  const cur=page==='product'?'products':page;
+  $('#nav').innerHTML=NAV.map(n=>`<a href="#/${n[0]}" class="${n[0]===cur?'on':''}">${t(n[1],n[2])}</a>`).join('');
+  $('#nav').classList.remove('open');$('#menu').setAttribute('aria-expanded','false');
+  $('#brand').textContent=t(CONFIG.name);$('#lang').textContent=lang==='ar'?'EN':'ع';
+  $('#wa').textContent=t('واتساب','WhatsApp');$('#wa').target=CONFIG.whatsapp?'_blank':'';$('#wa').href=waLink(t('مرحباً، لدي استفسار عن السقالات','Hello, I have a scaffolding enquiry'));
+  $('#ft').innerHTML=`<div class="wrap">© ${new Date().getFullYear()} ${t(CONFIG.name)} — ${t('السقالات وأنظمة العمل على الارتفاعات','Scaffolding and access systems')}</div>`;
+  document.title=(cur?t(...NAV.find(n=>n[0]===cur)?.slice(1)||['',''])+' | ':'')+t(CONFIG.name);
+  compare();observe();
+}
+function observe(){
+  io?.disconnect();
+  io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('show');const b=e.target.querySelector('[data-n]');if(b)count(b);io.unobserve(e.target)}),{threshold:.1});
+  document.querySelectorAll('.rv:not(.show)').forEach(el=>io.observe(el));
+}
+function count(b){const end=+b.dataset.n,s=performance.now();(function f(now){const k=Math.max(0,Math.min((now-s)/1400,1));b.textContent=Math.round(end*k)+(k===1?'+':'');if(k<1)requestAnimationFrame(f)})(s)}
+function compare(){
+  const s=[...document.querySelectorAll('.cmp')];if(!s.length)return;const p=s.map(x=>PRODUCTS[x.value]);
+  $('#cmpt').innerHTML=`<table><tr><th>${t('المعيار','Criterion')}</th>${p.map(x=>`<th>${t(x.n)}</th>`).join('')}</tr>${[['سرعة التركيب','Erection speed','speed'],['المرونة','Flexibility','flex'],['الارتفاع المعتاد','Typical height','h'],['الاستخدامات','Uses','u'],['الوصف','Description','d']].map(r=>`<tr><td><b>${t(r[0],r[1])}</b></td>${p.map(x=>`<td>${t(x[r[2]])}</td>`).join('')}</tr>`).join('')}</table>`;
+}
+
+let lbi=0;
+function lightbox(i){const g=galleryItems();lbi=(i+g.length)%g.length;$('#lbimg').innerHTML=g[lbi].html;$('#lbcap').textContent=g[lbi].cap;if(!$('#lb').open)$('#lb').showModal()}
+
+document.addEventListener('click',e=>{
+  const el=e.target.closest('button');if(!el)return;const d=el.dataset;
+  if(el.id==='lang'){lang=lang==='ar'?'en':'ar';try{localStorage.setItem('lang',lang)}catch(_){}render()}
+  else if(el.id==='menu')el.setAttribute('aria-expanded',$('#nav').classList.toggle('open'));
+  else if(d.pf||d.cf){el.parentNode.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b===el));
+    if(d.pf)$('#plist').innerHTML=prodCards(PRODUCTS.filter(p=>d.pf==='all'||p.id===d.pf));
+    else $('#jlist').innerHTML=projCards(PROJECTS.filter(p=>d.cf==='all'||p[0]===d.cf));observe()}
+  else if(d.thumb)$('#main').innerHTML=el.innerHTML;
+  else if(d.open)lightbox(+d.open);
+  else if(d.lb)+d.lb?lightbox(lbi+ +d.lb):$('#lb').close();
+  else if('print'in d)print();
+});
+document.addEventListener('keydown',e=>{if($('#lb').open&&e.key.startsWith('Arrow'))lightbox(lbi+((e.key==='ArrowRight')===(lang==='en')?1:-1))});
+document.addEventListener('change',e=>{
+  if(e.target.id==='mode')$('#dur').hidden=e.target.value!=='rent';
+  if(e.target.classList.contains('cmp'))compare();
+});
+document.addEventListener('submit',async e=>{
+  e.preventDefault();const f=e.target,fd=new FormData(f),out=f.parentNode.querySelector('.out');
+  if(f.id==='cf'){
+    const L=+fd.get('L'),H=+fd.get('H'),B=+fd.get('B'),bays=Math.ceil(L/B),lifts=Math.ceil(H/2),pos=(bays+1)*2,P=Math.min(+fd.get('P'),lifts);
+    const rows=[['قوائم رأسية (2 م)','Standards (2 m)',pos*lifts],['مدادات أفقية طولية','Ledgers',bays*2*(lifts+1)],['عوارض عرضية','Transoms',(bays+1)*(lifts+1)],['تقويات قطرية','Diagonal braces',Math.ceil(bays/4)*lifts*2],['قواعد قابلة للضبط','Base jacks',pos],['مساحة المنصات (م²، بعرض 1.2 م)','Platform area (m², 1.2 m wide)',Math.round(bays*B*1.2*P)],['مساحة الواجهة (م²)','Facade area (m²)',Math.round(L*H)]];
+    out.innerHTML=`<table>${rows.map(r=>`<tr><th>${t(r[0],r[1])}</th><td>${r[2]}</td></tr>`).join('')}</table><div class="note">${t('نتيجة أولية تحتاج إلى مراجعة هندسية.','Preliminary result; engineering review required.')}</div><a class="btn" href="#/quote">${t('اطلب عرض سعر','Request a quote')}</a>`;return;
+  }
+  const say=(msg,extra)=>{out.innerHTML='<div class="note"></div>';out.firstChild.textContent=msg;if(extra)out.append(extra)};
+  if(CONFIG.formEndpoint){
+    const btn=f.querySelector('button');btn.disabled=true;say(t('جارٍ الإرسال…','Sending…'));
+    try{const r=await fetch(CONFIG.formEndpoint,{method:'POST',body:fd,headers:{Accept:'application/json'}});if(!r.ok)throw 0;f.reset();say(t('تم استلام طلبك.','Your request was received.'))}
+    catch(_){say(t('تعذر الإرسال. حاول مرة أخرى أو اتصل بنا.','Sending failed. Try again or call us.'))}
+    btn.disabled=false;return;
+  }
+  const labels={name:['الاسم','Name'],phone:['الهاتف','Phone'],email:['البريد','Email'],project:['المشروع','Project'],location:['الموقع','Location'],type:['النوع','Type'],qty:['الكمية','Quantity'],mode:['الطلب','Request'],duration:['المدة','Period'],date:['التوريد','Delivery'],notes:['التفاصيل','Details']};
+  const val=(k,v)=>k==='mode'?t(v==='rent'?['تأجير','Rental']:['شراء','Purchase']):v;
+  const text=[...fd].filter(([k,v])=>labels[k]&&v&&!(k==='duration'&&fd.get('mode')!=='rent')).map(([k,v])=>`${t(labels[k])}: ${val(k,v)}`).join('\n');
+  if(CONFIG.whatsapp){window.open(waLink(text),'_blank','noopener');say(t('اضغط "إرسال" داخل واتساب لإتمام الطلب، وأرفق ملفاتك في المحادثة.','Press send in WhatsApp to finish, and attach your files in the chat.'))}
+  else{const pre=document.createElement('textarea');pre.rows=8;pre.readOnly=true;pre.value=text;say(t('لم يُرسل الطلب: لم يتم ربط وسيلة استقبال بعد. يمكنك نسخ البيانات التالية.','Not sent: no receiving channel is set up yet. You can copy the details below.'),pre)}
+});
+addEventListener('scroll',()=>{const h=document.documentElement;$('#hd').classList.toggle('sh',scrollY>10);$('#progress').style.width=(scrollY/(h.scrollHeight-h.clientHeight||1)*100)+'%'},{passive:true});
+addEventListener('hashchange',()=>{if($('#lb').open)$('#lb').close();render();scrollTo({top:0,behavior:'instant'})});
+addEventListener('beforeprint',()=>document.querySelectorAll('.rv').forEach(x=>x.classList.add('show')));
+if(CONFIG.gaId){const s=document.createElement('script');s.src='https://www.googletagmanager.com/gtag/js?id='+CONFIG.gaId;s.async=true;document.head.append(s);window.dataLayer=[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',CONFIG.gaId)}
+render();
+</script>
+</body>
+</html>
