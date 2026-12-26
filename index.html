@@ -105,6 +105,21 @@ dialog::backdrop{background:#000d}
 @media(max-width:760px){.hero .in{max-width:100%}.hero{display:block;padding:300px 0 48px}.hero:before,[dir=ltr] .hero:before{inset:20px 16px auto;width:auto;height:260px}}
 .btn:hover,.btn.alt:hover{color:#fff}
 .hero .btn.alt{border-color:var(--k)}
+.hero{min-height:440px}
+.scaf{background:var(--k);color:#fff;padding:26px 0}
+.scaf .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.scard{background:var(--d);border:1px solid #333;text-align:center;font-weight:700;padding:10px 10px 8px}
+.scard:hover{border-color:var(--y)}
+.scard svg{width:100%;height:240px}
+.lv{animation:build 8s ease-out infinite both}
+@keyframes build{0%{opacity:0;transform:translateY(-40px)}10%,88%{opacity:1;transform:none}100%{opacity:0}}
+.roll{animation:roll 6s ease-in-out infinite alternate}
+@keyframes roll{from{transform:translateX(-45px)}to{transform:translateX(45px)}}
+.load{animation:lift 5s ease-in-out infinite alternate}
+@keyframes lift{to{transform:translateY(-160px)}}
+.rope{transform-origin:258px 45px;animation:rope 5s ease-in-out infinite alternate}
+@keyframes rope{to{transform:scaleY(.1444)}}
+@media(max-width:760px){.scaf .wrap{grid-template-columns:1fr}.scard svg{height:200px}}
 </style>
 </head>
 <body>
@@ -202,8 +217,22 @@ const chips=(obj,attr)=>`<div class="chips"><button class="on" data-${attr}="all
 const field=(name,label,type='text',extra='')=>`<label>${label}<input name="${name}" type="${type}" ${extra}></label>`;
 const opts=a=>a.map(x=>`<option>${x}</option>`).join('');
 
+/* رسومات السقالات المتحركة في الواجهة */
+function scaffoldShow(){
+  const P='#c4c7cc',B='#7d8187',D='#f2f2f0';
+  const ln=(x1,y1,x2,y2,c=P,w=4)=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`;
+  const rc=(x,y,w,h,c=D)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}"/>`;
+  const man=(x,y)=>`<g><circle cx="${x}" cy="${y-31}" r="6" fill="${D}"/><path d="M${x-8} ${y-33}a8 8 0 0 1 16 0z" fill="${B}"/>${ln(x,y-25,x,y-12,D,5)}${ln(x,y-12,x-6,y,D)}${ln(x,y-12,x+6,y,D)}${ln(x,y-22,x+10,y-16,D,3)}</g>`;
+  const level=(y,i)=>{let g='';[60,120,180,240].forEach(x=>g+=ln(x,y,x,y-60));g+=ln(60,y,120,y-60,B,3)+ln(180,y,240,y-60,B,3)+ln(60,y-78,240,y-78,B,2)+rc(54,y-63,192,7);return `<g class="lv" style="animation-delay:${i*.7}s">${g}</g>`};
+  const facade=[260,200,140].map(level).join('')+[60,120,180,240].map(x=>rc(x-8,260,16,6,B)).join('');
+  const tower=`<g class="roll">${ln(105,245,105,70)}${ln(195,245,195,70)}${[245,190,135,80].map(y=>ln(105,y,195,y)).join('')}${ln(105,245,195,190,B,3)}${ln(195,190,105,135,B,3)}${ln(105,135,195,80,B,3)}${rc(98,76,104,7)}${ln(98,50,202,50,B,2)}${ln(105,76,105,50)}${ln(195,76,195,50)}${[105,195].map(x=>`<circle cx="${x}" cy="256" r="10" fill="none" stroke="${D}" stroke-width="4"/>`).join('')}</g>`;
+  const hoist=[60,140,200].map(x=>ln(x,266,x,60)).join('')+[200,130,60].map(y=>rc(54,y,152,7)+ln(60,y-20,200,y-20,B,2)).join('')+ln(60,266,140,200,B,3)+ln(140,200,60,130,B,3)+ln(60,130,140,60,B,3)+ln(200,45,262,45)+ln(200,66,240,45,B,3)+`<line class="rope" x1="258" y1="45" x2="258" y2="232" stroke="${D}" stroke-width="2"/><g class="load">${rc(240,232,36,26,B)}${ln(240,232,276,258,D,2)}</g>`+man(100,200)+man(170,130);
+  const card=(art,id,title)=>`<a class="scard rv" href="#/product/${id}"><svg viewBox="0 0 300 280" role="img" aria-label="${title}">${art}${rc(20,268,260,3,B)}</svg><span>${title}</span></a>`;
+  return `<div class="scaf"><div class="wrap">${card(facade,'ringlock',t('سقالات الواجهات','Facade scaffolding'))}${card(tower,'mobile',t('الأبراج المتحركة','Mobile towers'))}${card(hoist,'cuplock',t('أعمال الارتفاعات','Work at height'))}</div></div>`;
+}
+
 const PAGES={
-home:()=>`<div class="hero"><div class="wrap"><div class="in"><h1>${t('حلول متكاملة <b>لأنظمة السقالات</b> والهياكل المعدنية','Complete <b>scaffolding</b> and steel structure solutions')}</h1><p>${t('توريد وتأجير وتركيب وتصميم هندسي لشركات المقاولات والمصانع والمكاتب الهندسية.','Supply, rental, erection and engineering for contractors, factories and consultants.')}</p><div class="row"><a class="btn" href="#/products">${t('استعرض المنتجات','View products')}</a><a class="btn alt" href="#/quote">${t('اطلب عرض سعر','Request a quote')}</a></div></div></div></div><div class="hz"></div>`
+home:()=>`<div class="hero"><div class="wrap"><div class="in"><h1>${t('حلول متكاملة <b>لأنظمة السقالات</b> والهياكل المعدنية','Complete <b>scaffolding</b> and steel structure solutions')}</h1><p>${t('توريد وتأجير وتركيب وتصميم هندسي لشركات المقاولات والمصانع والمكاتب الهندسية.','Supply, rental, erection and engineering for contractors, factories and consultants.')}</p><div class="row"><a class="btn" href="#/products">${t('استعرض المنتجات','View products')}</a><a class="btn alt" href="#/quote">${t('اطلب عرض سعر','Request a quote')}</a></div></div></div></div>`+scaffoldShow()+`<div class="hz"></div>`
  +sec(t('من نحن','About us'),`<p class="rv">${t('شركة متخصصة في السقالات وأنظمة الوصول والعمل على الارتفاعات.','Specialists in scaffolding, access and work-at-height systems.')}</p><a class="btn" href="#/about">${t('اعرف المزيد','Learn more')}</a>`)
  +sec(t('منتجاتنا الرئيسية','Main products'),prodCards(PRODUCTS),'alt')
  +sec(t('خدماتنا','Services'),servCards())
